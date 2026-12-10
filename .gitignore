@@ -36,3 +36,4 @@ node_modules/
 package/
 svg-inkscape/
 target/
+*.ffcode
